@@ -1,5 +1,7 @@
 # ClickedOn Engineering Challenge
 
+> **⛔ This round is closed (14 August 2026).** The challenge is no longer accepting new submissions — the form at [careers.clickedon.co](https://careers.clickedon.co) is closed and new entries will not be reviewed. If you already submitted, you don't need to do anything; we reply to every passing submission. You're welcome to attempt the challenge for practice, but it won't count as an application.
+
 This is the application for our junior **AI-Native Software Engineer** role. There is no CV step — completing this challenge **is** the application.
 
 You have a small, broken slice of our real content-generation pipeline. Your job is to fix it so the test suite passes, then submit your repo. It should take **about two to three hours**.
